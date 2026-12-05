@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+.ruff_cache/
+/data/
+/results/*.tmp
